@@ -1,0 +1,20 @@
+{
+  "name": "attention-span",
+  "id": "attention-span",
+  "owner": { "name": "dberzan" },
+  "metadata": {
+    "description": "Vendored fork of alexgreensh/attention-span, frozen at the vetted commit. Claude manifest added by dberzan; upstream ships none.",
+    "version": "0.6"
+  },
+  "plugins": [
+    {
+      "name": "attention-span",
+      "source": "./",
+      "description": "Output styles that change how Claude writes back to you - attention-kind, rundown and spartan - plus a /style command to switch between them.",
+      "version": "0.6",
+      "author": { "name": "alexgreensh" },
+      "keywords": ["output-style", "writing", "attention", "adhd"],
+      "category": "workflow"
+    }
+  ]
+}

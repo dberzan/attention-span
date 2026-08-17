@@ -1,0 +1,8 @@
+{
+  "name": "attention-span",
+  "description": "Output styles that change how Claude writes back to you - attention-kind, rundown and spartan - plus a /style command to switch between them.",
+  "version": "0.6",
+  "author": { "name": "alexgreensh" },
+  "license": "AGPL-3.0",
+  "keywords": ["output-style", "writing", "attention", "adhd"]
+}
